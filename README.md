@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 Building AI/ML and full-stack projects<br><br>👯 Open to collaborating on AI, Data Engineering & Open Source<br><br>🤝 Learning more about Cloud, MLOps & scalable systems<br><br>🌱 Currently exploring Machine Learning, Python & DSA<br><br>💬 Ask me about AI/ML, Python, Java or Powerlifting<br><br>⚡ Coffee, code, and deadlifts ☕🏋️<br>
+🔭 Building AI/ML and full-stack projects<br><br>👯 Open to collaborating on AI, Data Engineering & Open Source<br><br>🤝 Learning more about Cloud, MLOps & scalable systems<br><br>🌱 Currently exploring Machine Learning, Python & DSA<br><br>💬 Ask me about AI/ML, Python, Java or Powerlifting<br><br>⚡ Coffee, code, and deadlifts ☕<br>
 
 
 ## 🌐 Socials:
